@@ -1,70 +1,59 @@
-<h1 align="center">陳彥彤 (Bob Chen)</h1>
+<div align="center">
 
-<p align="center">
-  <strong>AI / 全端講師 × 接案開發者</strong><br>
-  Spring Boot · React · LLM 應用整合 · 企業內訓
-</p>
+# 陳彥彤 YC (Bob Chen)
 
-<p align="center">
-  <a href="mailto:bobchen184@gmail.com"><img src="https://img.shields.io/badge/Email-bobchen184%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
-  <a href="https://yanchen184.github.io/ai-lecturer-bob/"><img src="https://img.shields.io/badge/Website-ai--lecturer--bob-2563EB?style=flat-square&logo=githubpages&logoColor=white"></a>
-  <img src="https://img.shields.io/badge/Location-Taiwan-22C55E?style=flat-square">
-</p>
+### **把 AI 真的接到公司系統的講師 / 顧問**
 
----
+Java 後端 8 年 · AI 工程師 2 年 · Taiwan
 
-## 👋 關於我
+<br>
 
-職訓局 AI 課程講師 × 全端接案開發者，深耕 **Java 後端 + React 前端 + LLM 應用整合**。
+[![Visit Site](https://img.shields.io/badge/🌐_前往品牌站_·_陳彥彤_YC-FACC15?style=for-the-badge&labelColor=000000)](https://yanchen184.github.io/ai-lecturer-bob/)
+[![Email](https://img.shields.io/badge/📧_bobchen184@gmail.com-EA4335?style=for-the-badge&logoColor=white)](mailto:bobchen184@gmail.com)
 
-把企業內部繁瑣流程，用 **AI + 全端工程**串成自動化系統，是我擅長的事。
+</div>
 
 ---
 
-## 💼 接案項目
+## 一句話
 
-| 類型 | 內容 | 適合對象 |
-|---|---|---|
-| 🧠 **AI / LLM 整合** | RAG 知識庫、客服 Bot、GPT 流程自動化、Claude / OpenAI API 應用 | 想導入 AI 但不知道從哪開始的中小企業 |
-| ☕ **後端系統** | Spring Boot · Java 21 · MSSQL · 排程 / 批次 / API 整合 | 內部系統、企業整合、ERP 周邊工具 |
-| ⚛️ **前端開發** | React · TypeScript · Vite · 中後台介面 / 內部工具 | 需要客製化內部系統的團隊 |
-| 🎓 **企業內訓 / 講師** | AI、Java、Kubernetes、Docker 客製化培訓 | 想升級技術團隊的企業 / 政府機關 |
-
-> 💬 **接案／合作洽詢**：[bobchen184@gmail.com](mailto:bobchen184@gmail.com)
+> **內訓現場的範例,就是我自己 production 系統的同一段 code。**
+>
+> 不是「我研究別人怎麼用 AI 就教什麼」 — 是「我每天用什麼,你下週就上手什麼」。
 
 ---
 
-## 🛠️ 技術棧
+## 🤝 接案 / 合作
 
-**後端**　　Java 21 · Spring Boot · Spring Security · JPA · MSSQL · MySQL · Quartz
-**前端**　　React · TypeScript · Vite · Tailwind CSS · Next.js
-**AI／LLM**　Claude API · OpenAI · LangChain · RAG · Vector DB · MCP
-**DevOps**　Docker · Kubernetes · GitHub Actions · Playwright · Linux
-
----
-
-## 📌 精選作品
-
-| 專案 | 說明 |
+| 類型 | 內容 |
 |---|---|
-| [**ai-lecturer-bob**](https://github.com/yanchen184/ai-lecturer-bob) | 講師個人網站，AI 教學服務入口 |
-| [**yc-plugin**](https://github.com/yanchen184/yc-plugin) | Claude Code toolkit，含 YouTube 上傳等實用 plugin |
-| [**k8s-course-labs**](https://github.com/yanchen184/k8s-course-labs) | Kubernetes 課程實作檔案，搭配 Udemy 課程 |
-| [**java-concurrency-guide**](https://github.com/yanchen184/java-concurrency-guide) | Java 高併發完全指南：多執行緒、執行緒池、JUC、AQS、CAS |
-| [**claude-self-sync**](https://github.com/yanchen184/claude-self-sync) | 跨機 sync `~/.claude` 設定的 bash 工具，safety-first |
-| [**docker-course-docs**](https://github.com/yanchen184/docker-course-docs) | Docker 課程講稿閱讀器，14 小時完整教學內容 |
+| 🧠 **AI 企業內訓** | Claude Code / AI Agent / AI 工作流,客製化講義,學員下課就能在工位繼續用 |
+| 🛠️ **AI 導入顧問** | 從需求盤點到系統落地,陪企業把 AI 真的接到內部流程(已交付:醫療決策輔助、語音辨識、會議 RAG 等 3 個 NDA 案) |
+| ⚛️ **全端 / 雲端開發接案** | Java Spring Boot · React / TypeScript · K8s · Astro,可承接從 PoC 到 production |
+| 🎓 **企業內訓 - 後端 / 雲端** | Java、Kubernetes、Docker、CI/CD 客製化培訓 |
+
+> **合作流程**:來信討論 → 需求盤點 → 方案 + 報價 → 簽約 → 交付
+> 採 **審估制** — 依需求情境、團隊規模、交付期程個案評估
+> 📧 **bobchen184@gmail.com**
 
 ---
 
-## 📊 GitHub Stats
+## 📌 精選 Repos
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yanchen184&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yanchen184&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170">
-</p>
+下方的 Pinned 區塊有完整 6 個作品。重點 3 個:
+
+- 🌐 **[ai-lecturer-bob](https://github.com/yanchen184/ai-lecturer-bob)** — 本人品牌站,**Live**: https://yanchen184.github.io/ai-lecturer-bob/  ← 真的接案前先看這個
+- 🧰 **[yc-plugin](https://github.com/yanchen184/yc-plugin)** — Personal Claude Code toolkit,工作流自動化(YouTube 上傳等)
+- ☸️ **[k8s-course-labs](https://github.com/yanchen184/k8s-course-labs)** — Kubernetes 課程實作檔案,搭配 Udemy 課程
 
 ---
 
-<p align="center">
-  <sub>📧 接案／合作／企業內訓邀約：<a href="mailto:bobchen184@gmail.com">bobchen184@gmail.com</a></sub>
-</p>
+<div align="center">
+
+### 想找我合作?
+
+直接寄信 → **[bobchen184@gmail.com](mailto:bobchen184@gmail.com)**
+
+或先逛品牌站看實作風格 → **[yanchen184.github.io/ai-lecturer-bob](https://yanchen184.github.io/ai-lecturer-bob/)**
+
+</div>
